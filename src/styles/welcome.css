@@ -1,0 +1,134 @@
+/* ===============================
+   WELCOME / HERO PAGE
+================================ */
+
+.content-wrapper {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7fb;
+  padding: 3rem 1.5rem;
+}
+
+/* Main hero container */
+.card {
+  width: 100%;
+  max-width: 1200px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+/* Header / hero text */
+.card-header {
+  max-width: 620px;
+  margin-bottom: 2.5rem;
+}
+
+.company-brand-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* Main heading */
+.card-header h1 {
+  font-size: clamp(2.5rem, 4vw, 3.3rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 1rem 0;
+  color: #0f172a;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #475569;
+  max-width: 520px;
+}
+
+/* Tagline */
+.tagline {
+  margin-top: 0.75rem;
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* Body */
+.card-body {
+  max-width: 620px;
+}
+
+/* Welcome message */
+.welcome-message {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #334155;
+  margin-bottom: 2.5rem;
+}
+
+/* Objectives */
+.overview-box {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.6rem 1.8rem;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+  margin-bottom: 2.5rem;
+}
+
+.overview-box h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #0f172a;
+}
+
+.overview-list {
+  padding-left: 1.2rem;
+}
+
+.overview-list li {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* CTA */
+.cta-wrapper {
+  margin-top: 1.5rem;
+}
+
+.btn-large {
+  font-size: 1rem;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 14px 32px rgba(8, 145, 178, 0.25);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    padding: 2rem 1rem;
+  }
+
+  .card-header,
+  .card-body {
+    max-width: 100%;
+  }
+
+  .card-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .cta-wrapper {
+    text-align: center;
+  }
+}

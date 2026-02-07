@@ -1,0 +1,375 @@
+
+{
+  "company": {
+    "name": "Intellismith",
+    "tagline": "Empowering Talent, Enabling Innovations",
+    "website": "https://intellismith.com/",
+    "description": "We don't just hire — we transform. At Intellismith, we connect talent with opportunity and help organizations build future-ready teams."
+  },
+  "welcome": {
+    "title": "Welcome to Intellismith",
+    "subtitle": "Employee Induction Program",
+    "message": "You've been selected to join Intellismith — a trusted partner for enterprise solutions. Complete this interactive induction journey to master our company's core knowledge, technology solutions, and learning & development offerings.",
+    "objectives": [
+      "Understand Intellismith's journey from talent acquisition to enterprise solutions",
+      "Learn about our Technology Solutions: Cloud, AI, and Cybersecurity",
+      "Explore our Learning & Development platform and capabilities",
+      "Complete the final challenge to earn your induction certificate"
+    ]
+  },
+  "level1": {
+    "title": "Level 1: Company Overview",
+    "overview": {
+      "heading": "About Intellismith",
+      "content": "From pioneering technology resource outsourcing and talent acquisition to becoming a trusted partner for enterprise solutions and launching a state-of-the-art training & assessment platform — Intellismith has grown with innovation at its core. With capabilities in delivering enterprise-grade technology solutions, we support digital transformation journeys through cloud enablement, AI, automation, secure and scalable IT services."
+    },
+    "description": "Read the information provided and select the correct option",
+    "timeline": [
+      {
+        "id": 1,
+        "year": "Phase 1",
+        "event": "Technology Resource Outsourcing & Talent Acquisition",
+        "description": "Pioneered in sourcing and placing tech talent"
+      },
+      {
+        "id": 2,
+        "year": "Phase 2",
+        "event": "Trusted Enterprise Partner",
+        "description": "Became a trusted partner for enterprise solutions"
+      },
+      {
+        "id": 3,
+        "year": "Phase 3",
+        "event": "Training & Assessment Platform",
+        "description": "Launched state-of-the-art training & assessment platform"
+      },
+      {
+        "id": 4,
+        "year": "Phase 4",
+        "event": "Cloud & AI Enablement",
+        "description": "Digital transformation through cloud, AI, and automation"
+      },
+      {
+        "id": 5,
+        "year": "Phase 5",
+        "event": "Secure & Scalable IT Services",
+        "description": "Enterprise-grade secure and scalable technology solutions"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "question": "What is at the core of Intellismith's growth?",
+        "options": [
+          "Cost reduction",
+          "Innovation",
+          "Market expansion only",
+          "Outsourcing only"
+        ],
+        "correct": 1,
+        "points": 50
+      },
+      {
+        "id": 2,
+        "question": "Which capabilities does Intellismith use to support digital transformation?",
+        "options": [
+          "Manual processes only",
+          "Cloud enablement, AI, automation, and secure IT services",
+          "Offshore staffing only",
+          "Traditional consulting"
+        ],
+        "correct": 1,
+        "points": 50
+      },
+      {
+        "id": 3,
+        "question": "What type of platform has Intellismith launched?",
+        "options": [
+          "E-commerce platform",
+          "State-of-the-art training & assessment platform",
+          "Social media platform",
+          "Gaming platform"
+        ],
+        "correct": 1,
+        "points": 50
+      }
+    ],
+    "points": 150
+  },
+  "level2": {
+    "title": "Level 2: Technology Solutions",
+    "overview": {
+      "heading": "Intellismith Technology Solutions",
+      "sections": [
+        {
+          "title": "Cloud Transformation & Hybrid Cloud Solutions",
+          "points": [
+            "Scalable infrastructure for enterprise workloads",
+            "Seamless migration from on-premise to cloud",
+            "Multi-cloud and hybrid cloud strategy",
+            "Cost optimization and performance enhancement"
+          ]
+        },
+        {
+          "title": "AI, Advanced Analytics & Cognitive Solutions",
+          "points": [
+            "Machine learning and AI-driven insights",
+            "Predictive analytics for business decisions",
+            "Natural language processing capabilities",
+            "Intelligent automation and process optimization"
+          ]
+        },
+        {
+          "title": "Cybersecurity & Compliance",
+          "points": [
+            "Enterprise-grade security frameworks",
+            "Regulatory compliance (GDPR, SOC2, ISO)",
+            "Identity and access management",
+            "Threat detection and incident response"
+          ]
+        }
+      ]
+    },
+    "description": "Match each Technology Solution with its key capability",
+    "matches": [
+      {
+        "concept": "Cloud Transformation",
+        "example": "Seamless migration from on-premise to cloud with multi-cloud strategy"
+      },
+      {
+        "concept": "AI & Analytics",
+        "example": "Machine learning and predictive analytics for business decisions"
+      },
+      {
+        "concept": "Cognitive Solutions",
+        "example": "Natural language processing and intelligent automation"
+      },
+      {
+        "concept": "Cybersecurity",
+        "example": "Enterprise-grade security frameworks and threat detection"
+      },
+      {
+        "concept": "Compliance",
+        "example": "Regulatory compliance including GDPR, SOC2, and ISO"
+      },
+      {
+        "concept": "Hybrid Cloud",
+        "example": "Scalable infrastructure for enterprise workloads across environments"
+      }
+    ],
+    "points": 150
+  },
+  "level3": {
+    "title": "Level 3: Learning & Development",
+    "description": "Watch the company brief video and answer the questions below",
+    "videoUrl": "./video/l3.mp4",
+    "videoPlaceholder": "Add your company brief video URL in content.json (level3.videoUrl). Use YouTube embed format: https://www.youtube.com/embed/VIDEO_ID",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does Intellismith's tagline emphasize?",
+        "options": [
+          "Cost savings",
+          "Empowering Talent and Enabling Innovations",
+          "Global expansion",
+          "Technology only"
+        ],
+        "correct": 1,
+        "points": 50
+      },
+      {
+        "id": 2,
+        "question": "What are Intellismith's core service offerings?",
+        "options": [
+          "Only recruitment",
+          "Technology Solutions, Outsourcing & Talent Acquisition, Learning & Development",
+          "Only training",
+          "Only IT consulting"
+        ],
+        "correct": 1,
+        "points": 50
+      },
+      {
+        "id": 3,
+        "question": "Which industry domains does Intellismith specialize in?",
+        "options": [
+          "Only software development",
+          "Software Testing, Data Science, API Development, Sales, and more",
+          "Only sales",
+          "Only data entry"
+        ],
+        "correct": 1,
+        "points": 50
+      },
+      {
+        "id": 4,
+        "question": "What is Intellismith's approach to talent?",
+        "options": [
+          "We just hire",
+          "We don't just hire — we transform and build future-ready teams",
+          "We only train",
+          "We outsource only"
+        ],
+        "correct": 1,
+        "points": 50
+      }
+    ],
+    "points": 200
+  },
+  "finalChallenge": {
+    "title": "Final Challenge - Video Quiz",
+    "subtitle": "Intellismith Technology Solutions",
+    "description": "Watch the video and answer questions as they appear. You have 5 seconds to answer each question!",
+    "videoUrl": "./video/final.mp4",
+    "videoDuration": 90,
+    "questionTimeLimit": 5,
+    "rules": [
+      "Video duration: 1 minute 30 seconds",
+      "Questions will pause the video automatically",
+      "You have only 5 seconds to answer each question",
+      "Answer must be submitted within 5 seconds or points will not be awarded",
+      "If no answer is selected, you receive 0 points for that question",
+      "After answering, the video will resume to the next question",
+      "Total points: 600 (100 points per question)"
+    ],
+    "questions": [
+      {
+      "id": 1,
+      "question": "Who are Intellismith’s key technology partners?",
+      "videoTimeStart": 6,
+      "options": [
+        "AWS and Google",
+        "IBM and Microsoft",
+        "Oracle and SAP",
+        "Meta and Apple"
+      ],
+      "correct": 1,
+      "points": 100
+    },
+    {
+      "id": 2,
+      "question": "Which solution focuses on cloud migration?",
+      "videoTimeStart": 18,
+      "options": [
+        "Cybersecurity",
+        "Cloud Transformation & Hybrid Cloud",
+        "ERP Systems",
+        "IT Support"
+      ],
+      "correct": 1,
+      "points": 100
+    },
+    {
+      "id": 3,
+      "question": "What is modernized during digital transformation?",
+      "videoTimeStart": 32,
+      "options": [
+        "Marketing tools",
+        "Legacy systems",
+        "HR policies",
+        "Sales process"
+      ],
+      "correct": 1,
+      "points": 100
+    },
+    {
+      "id": 4,
+      "question": "Which technology turns data into insights?",
+      "videoTimeStart": 46,
+      "options": [
+        "Manual reporting",
+        "AI and Analytics",
+        "Email tools",
+        "Spreadsheets"
+      ],
+      "correct": 1,
+      "points": 100
+    },
+    {
+      "id": 5,
+      "question": "Which AI solutions are mentioned?",
+      "videoTimeStart": 56,
+      "options": [
+        "Rule-based AI",
+        "GenAI and Conversational AI",
+        "Image editing AI",
+        "Voice assistants only"
+      ],
+      "correct": 1,
+      "points": 100
+    },
+    {
+      "id": 6,
+      "question": "What ensures secure enterprise systems?",
+      "videoTimeStart": 70,
+      "options": [
+        "Faster servers",
+        "Cybersecurity and Compliance",
+        "UI redesign",
+        "Data storage"
+      ],
+      "correct": 1,
+      "points": 100
+    }
+    ],
+    "points": 600
+  },
+  "ranks": {
+    "perfect": {
+      "minPercentage": 95,
+      "title": "Exemplary",
+      "icon": "🥇",
+      "description": "Outstanding performance! You've mastered the induction."
+    },
+    "excellent": {
+      "minPercentage": 80,
+      "title": "Excellent",
+      "icon": "🥈",
+      "description": "Great job! Strong understanding of Intellismith."
+    },
+    "good": {
+      "minPercentage": 60,
+      "title": "Good",
+      "icon": "🥉",
+      "description": "Well done! Keep learning and growing."
+    },
+    "pass": {
+      "minPercentage": 40,
+      "title": "Completed",
+      "icon": "✅",
+      "description": "You've completed the induction. Review materials to strengthen your knowledge."
+    }
+  },
+  "badges": {
+    "company-explorer": {
+      "name": "Company Explorer",
+      "description": "Completed Level 1: Company Overview",
+      "icon": "🏢"
+    },
+    "tech-master": {
+      "name": "Tech Master",
+      "description": "Completed Level 2: Technology Solutions",
+      "icon": "💻"
+    },
+    "learning-champion": {
+      "name": "Learning Champion",
+      "description": "Completed Level 3: Learning & Development",
+      "icon": "🎓"
+    },
+    "induction-hero": {
+      "name": "Induction Hero",
+      "description": "Completed Final Challenge",
+      "icon": "🏆"
+    },
+    "perfect-score": {
+      "name": "Perfect Score",
+      "description": "Achieved 100% on Final Challenge",
+      "icon": "⭐"
+    },
+    "speed-demon": {
+      "name": "Speed Demon",
+      "description": "Completed Final Challenge in under 3 minutes",
+      "icon": "⚡"
+    }
+  }
+}
